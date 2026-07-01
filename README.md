@@ -1,6 +1,6 @@
-# Auto Parts Warehouse Manager
+# Car Parts Warehouse Manager
 
-A role-based auto parts warehouse management system with inventory tracking, supplier management, sales processing, and granular search capabilities.
+A car parts warehouse management system with inventory tracking, supplier management, sales processing, and granular search capabilities.
 
 ## Tech Stack
 
@@ -27,8 +27,8 @@ A role-based auto parts warehouse management system with inventory tracking, sup
 
 ## Key Features
 
-- **Authorization system** — three-tier role-based access control (Guest, Worker, Admin)
-- **Part types management** — add, remove, and organize auto part categories
+- **Authorization system** — three-tier RBAC (Guest, Worker, Admin)
+- **Part types management** — add, remove, and organize car parts categories
 - **Parts management** — add parts with or without new type creation, bypass supply workflow
 - **Stock write-off** — remove parts from inventory bypassing sales
 - **Supplier management** — add, remove, and update supplier information
@@ -36,4 +36,4 @@ A role-based auto parts warehouse management system with inventory tracking, sup
 - **Sales processing** — complete checkout and transaction recording
 - **Inventory visibility** — real-time stock overview for administrators
 - **Search system** — search by part number, type name, contract number, supplier name, and article code across dedicated pages
-- **Filtering** — filter auto parts by multiple criteria
+- **Filtering** — filter car parts by multiple criteria
