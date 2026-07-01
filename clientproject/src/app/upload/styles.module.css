@@ -1,0 +1,76 @@
+.importContainer {
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.inputSection {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.inputSection input[type="text"] {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex-grow: 1;
+}
+
+.inputSection button {
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.inputSection button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.inputSection button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.previewSection {
+    margin-top: 20px;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.tableContainer {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.dataTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.dataTableHeader, .dataTableCell {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.dataTableHeader {
+    background-color: #f2f2f2;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.invalidTypeRow {
+    color: red;
+    font-style: italic;
+}

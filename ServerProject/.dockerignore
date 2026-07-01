@@ -1,0 +1,7 @@
+node_modules
+transport_documents
+dist
+*.log
+*.md
+.git
+.idea

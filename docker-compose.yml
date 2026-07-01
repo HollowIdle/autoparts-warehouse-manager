@@ -1,0 +1,42 @@
+services:
+  frontend:
+    build:
+      context: "clientproject/"
+      dockerfile: "Dockerfile"
+      args: 
+        - NEXT_PUBLIC_API_BASE_URL=${NEXT_PUBLIC_API_BASE_URL}
+    container_name: frontend
+    environment:
+      - NEXT_PUBLIC_API_BASE_URL=${NEXT_PUBLIC_API_BASE_URL}
+    ports:
+      - 80:5000
+      - 443:443
+    restart: unless-stopped
+  backend:
+    build:
+      context: "ServerProject/"
+      dockerfile: "Dockerfile"
+    container_name: backend
+    environment: 
+      - DB_HOST=db
+      - DB_PORT=${DB_PORT}
+      - DB_USER=${DB_USER}
+      - DB_PASS=${DB_PASS}
+      - DB_DIALECT=postgres
+      - DB_NAME_TEST=${DB_NAME_TEST}
+      - DB_NAME_DEVELOPMENT=${DB_NAME_DEVELOPMENT}
+      - DB_NAME_PRODUCTION=${DB_NAME_PRODUCTION}
+      - JWTKEY=${JWTKEY}
+      - TOKEN_EXPIRATION=${TOKEN_EXPIRATION}
+      - BEARER=Bearer
+    ports:
+      - 3000:3000
+    restart: unless-stopped
+  db:
+    image: postgres
+    restart: unless-stopped
+    shm_size: 128mb
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - 6666:5432
